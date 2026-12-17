@@ -1,0 +1,42 @@
+# flows/app-flows.yaml — generic flow template.
+# Refine per real app from live screen captures (docs/05): every screen the
+# walker can land on, weighted actions, gotos between screens.
+#
+# Action kinds: tap (fx/fy fractions), scroll_up, scroll_down, back, home,
+# text, wait, open_app. goto jumps to another screen instead of advancing.
+
+start: home
+
+ambient:
+  background: 0.15   # chance of home + 20-90s idle + relaunch between actions
+  playstore: 0.10    # chance of a Play Store browse detour
+  home: 0.10         # chance of wandering to the launcher
+
+screens:
+  home:
+    actions:
+      - {kind: tap, fx: 0.5, fy: 0.45, weight: 3, goto: main}       # app icon
+      - {kind: tap, fx: 0.5, fy: 0.60, weight: 1, goto: main}
+      - {kind: wait, wait_s: 2.0, weight: 1}
+
+  main:
+    actions:
+      - {kind: scroll_down, weight: 4, goto: feed}
+      - {kind: tap, fx: 0.5, fy: 0.20, weight: 2, goto: detail}
+      - {kind: tap, fx: 0.85, fy: 0.92, weight: 1, goto: detail}
+      - {kind: back, weight: 1, goto: home}
+
+  feed:
+    actions:
+      - {kind: scroll_down, weight: 5}
+      - {kind: scroll_up, weight: 2}
+      - {kind: tap, fx: 0.5, fy: 0.40, weight: 3, goto: detail}
+      - {kind: tap, fx: 0.5, fy: 0.75, weight: 2, goto: detail}
+      - {kind: back, weight: 1, goto: main}
+
+  detail:
+    actions:
+      - {kind: scroll_down, weight: 4}
+      - {kind: scroll_up, weight: 1}
+      - {kind: tap, fx: 0.9, fy: 0.08, weight: 2, goto: feed}       # close
+      - {kind: back, weight: 2, goto: feed}

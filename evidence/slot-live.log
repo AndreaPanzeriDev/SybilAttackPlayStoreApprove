@@ -1,0 +1,3 @@
+slot tester-01 on tester-01 (port 5554)...
+  booted=True boot_s=0.0 killed=True error=-
+  session dur=154.1s actions=18

@@ -1,0 +1,12 @@
+session tester-01 seed=7 dur=136.4s actions=9 error=-
+      0.3s [system] wake KEYCODE_WAKEUP
+      4.9s [system] launch com.android.settings
+      7.5s [home] tap 533,1077
+     11.0s [main] scroll_down 452ms
+     16.1s [ambient] home wander to launcher
+     25.0s [feed] scroll_up 463ms
+     28.3s [ambient] home wander to launcher
+     35.4s [detail] tap 973,193
+     37.9s [ambient] playstore com.android.vending launch
+     48.9s [feed] tap 534,955
+     52.8s [ambient] background home + idle
