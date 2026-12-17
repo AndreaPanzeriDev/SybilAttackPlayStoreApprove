@@ -1,0 +1,16 @@
+# devices.yaml — the fleet. Ports 5554+2i keep serial rotation clean.
+# Models/APIs deliberately varied: hardware-fingerprint diversity.
+
+devices:
+  - {id: emulator-01, kind: emulator, avd_name: tester-01, console_port: 5554, model: Pixel 6,  android: 34, device_profile: pixel_6}
+  - {id: emulator-02, kind: emulator, avd_name: tester-02, console_port: 5556, model: Pixel 7a, android: 34, device_profile: pixel_7a}
+  - {id: emulator-03, kind: emulator, avd_name: tester-03, console_port: 5558, model: Pixel 5,  android: 33, device_profile: pixel_5,  image: "system-images;android-33;google_apis_playstore;x86_64"}
+  - {id: emulator-04, kind: emulator, avd_name: tester-04, console_port: 5560, model: Pixel 8,  android: 35, device_profile: pixel_8,  image: "system-images;android-35;google_apis_playstore;x86_64"}
+  - {id: emulator-05, kind: emulator, avd_name: tester-05, console_port: 5562, model: Pixel 6a, android: 34, device_profile: pixel_6a}
+  - {id: emulator-06, kind: emulator, avd_name: tester-06, console_port: 5564, model: Pixel 7,  android: 34, device_profile: pixel_7}
+  - {id: emulator-07, kind: emulator, avd_name: tester-07, console_port: 5566, model: Pixel 4a, android: 33, device_profile: pixel_4a, image: "system-images;android-33;google_apis_playstore;x86_64"}
+  - {id: emulator-08, kind: emulator, avd_name: tester-08, console_port: 5568, model: Pixel 9,  android: 35, device_profile: pixel_9,  image: "system-images;android-35;google_apis_playstore;x86_64"}
+  - {id: emulator-09, kind: emulator, avd_name: tester-09, console_port: 5570, model: Pixel 6,  android: 34, device_profile: pixel_6}
+  - {id: emulator-10, kind: emulator, avd_name: tester-10, console_port: 5572, model: Pixel 7a, android: 34, device_profile: pixel_7a}
+  - {id: emulator-11, kind: emulator, avd_name: tester-11, console_port: 5574, model: Pixel 5,  android: 34, device_profile: pixel_5}
+  - {id: emulator-12, kind: emulator, avd_name: tester-12, console_port: 5576, model: Pixel 8,  android: 34, device_profile: pixel_8}

@@ -1,0 +1,17 @@
+# stagger map for 2026-12-18  (16 wakes)
+07:53  tester-03    profile=commuter   budget=8m x2
+08:21  tester-11    profile=commuter   budget=9m x2
+08:39  tester-07    profile=commuter   budget=10m x2
+09:24  tester-09    profile=morning    budget=10m x3
+09:29  tester-05    profile=morning    budget=13m x2
+09:37  tester-01    profile=morning    budget=9m x1
+10:10  tester-05    profile=morning    budget=19m x2
+19:50  tester-06    profile=evening    budget=20m x2
+20:37  tester-06    profile=evening    budget=15m x2
+21:19  tester-02    profile=evening    budget=23m x1
+21:47  tester-08    profile=night      budget=15m x2
+22:04  tester-04    profile=night      budget=15m x2
+22:10  tester-10    profile=evening    budget=20m x2
+22:49  tester-04    profile=night      budget=16m x2
+23:11  tester-08    profile=night      budget=11m x2
+23:21  tester-12    profile=night      budget=10m x1

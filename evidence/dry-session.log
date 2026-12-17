@@ -1,0 +1,27 @@
+session tester-01 seed=7 dur=0.0s actions=25 error=-
+      0.0s [-] wake dry-run
+      0.0s [home] tap main
+      3.0s [main] scroll_down feed
+      7.7s [feed] back main
+     10.1s [main] tap detail
+     12.3s [detail] scroll_down 
+     15.3s [home] wait 
+     18.8s [main] scroll_down feed
+     21.6s [feed] scroll_up 
+     31.2s [detail] scroll_up 
+     32.9s [home] tap main
+     34.6s [main] tap detail
+     44.3s [detail] tap feed
+     46.6s [feed] back main
+     51.0s [main] scroll_down feed
+     54.6s [feed] tap detail
+     57.4s [detail] scroll_down 
+     59.7s [home] tap main
+     61.9s [main] tap detail
+     63.7s [detail] scroll_up 
+     66.7s [home] wait 
+     69.3s [main] scroll_down feed
+     73.9s [feed] tap detail
+     76.1s [detail] tap feed
+     78.5s [feed] back main
+     88.0s [main] tap detail

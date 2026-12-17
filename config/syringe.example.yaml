@@ -1,0 +1,21 @@
+# syringe.yaml — farm-wide settings
+package: com.example.app
+adb_path: ~/android-sdk/platform-tools/adb          # <-- real package name goes here (or --package)
+flows_file: flows/app-flows.yaml
+state_dir: state
+opt_in_url_template: "https://play.google.com/apps/testing/{package}"
+
+avd_defaults:
+  sdk_home: ~/android-sdk
+  image: system-images;android-34;google_apis_playstore;x86_64
+  device_profile: pixel_6
+  sdcard: 512M
+  ram_mb: 0                        # 0 = emulator auto-sizes
+
+slot:
+  boot_timeout_s: 240              # measured boot ~43s; generous cap
+  hard_cap_s: 1500                 # ~25 min per slot, then forced kill
+  teardown_s: 60
+
+session_defaults:
+  budget_s: 600
